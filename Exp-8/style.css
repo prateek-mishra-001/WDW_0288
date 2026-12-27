@@ -62,3 +62,11 @@ body {
     margin: 1px 0;
 }
 
+@media (max-width: 650px) {
+    .profiles {
+        width: 94%;
+        flex-direction: column;
+        min-height: auto;
+        padding: 15px;
+    }
+}
