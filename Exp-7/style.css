@@ -1,0 +1,63 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 8px;
+    font-family: "Times New Roman", serif;
+    font-size: 20px;
+    background: #ffffff;
+}
+
+.page {
+    min-height: 120px;
+    border: 1px solid #222222;
+    padding: 4px;
+}
+
+.heading {
+    display: block;
+    width: 100%;
+    height: 34px;
+    line-height: 34px;
+    text-align: center;
+    background-color: #d3d3d3;
+    color: #222222;
+    margin-bottom: 8px;
+}
+
+.red {
+    color: red;
+}
+
+.main-menu a,
+.user-menu a {
+    display: inline-block;
+    padding: 5px 7px;
+    margin: 0 3px 5px 0;
+    text-decoration: none;
+    color: #555555;
+    font-size: 16px;
+}
+
+/* First navigation menu */
+.main-menu a {
+    float: left;
+    background-color: #b9dcf5;
+}
+
+/* Second navigation menu */
+.user-menu {
+    clear: both;
+}
+
+.user-menu a {
+    float: left;
+    background-color: #80ed83;
+}
+
+/* Clear floats */
+.clearfix {
+    clear: both;
+}
