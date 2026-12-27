@@ -62,3 +62,24 @@ body {
     font-size: 9px;
 }
 
+/* Tablet: two product cards per row */
+@media (max-width: 1024px) {
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile: one product card per row */
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .product-container {
+        width: 100%;
+    }
+
+    .product-grid {
+        grid-template-columns: 1fr;
+    }
+}
