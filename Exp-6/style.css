@@ -80,4 +80,18 @@ body {
     margin-left: 8px;
 }
 
+/* Add to Cart button */
+.product-card button {
+    background-color: #0666CC;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    width: 100%;
+}
 
+.product-card button:hover {
+    background-color: #0056B3;
+}
