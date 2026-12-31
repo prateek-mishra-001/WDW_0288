@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="T-Kart and MinutesX shopping website design project">
+        <title>Your Treasure Trove Online | T-Kart</title>
+        <link rel="stylesheet" href="../style.css">
+        <link rel="icon" type="image/png" sizes="64x64" href="../assets/images/favicon-tkart.png">
+    </head>
+
+    <body class="mart">
+        <input class="theme-input" type="radio" name="theme" disabled aria-hidden="true" id="light">
+        <input class="theme-input" type="radio" name="theme" disabled aria-hidden="true" id="dark" checked>
+        <div class="topline">
+            <div class="wrap">
+                <span>✦ Discover your next treasure</span>
+                <span>Electronics • Fashion • Home • More</span>
+            </div>
+        </div>
+
+        <header>
+            <input class="menu-toggle" type="checkbox" id="mobile-menu" aria-label="Toggle navigation menu">
+            <div class="head wrap">
+                <label class="menu-button" for="mobile-menu" title="Open or close menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                    <span class="sr-only">Menu</span>
+                </label>
+                <a class="brand-lockup" href="index.html" aria-label="T-Kart home">
+                    <span class="logo "></span>
+                    <span class="brand-text">T-Kart<small>Treasure Kart</small></span>
+                </a>
+                <div class="search-box">
+                    <div class="search-field">
+                        <label class="search-icon" for="site-search" aria-label="Search">⌕</label>
+                        <input
+                            type="search"
+                            id="site-search"
+                            list="product-suggestions"
+                            placeholder="Search products, categories &amp; more"
+                            aria-label="Search product names"
+                            autocomplete="off"
+                        >
+                        <a class="search-browse" href="search.html" aria-label="Browse all products">Browse →</a>
+                    </div>
+                    <datalist id="product-suggestions">
+                        <option value="Active Smartwatch"></option>
+                        <option value="AirBeat Wireless Earbuds"></option>
+                        <option value="AirLite 14 Laptop"></option>
+                        <option value="Amber Crossbody Bag"></option>
+                        <option value="Azure Lounge Sofa"></option>
+                        <option value="Boom Mini Bluetooth Speaker"></option>
+                        <option value="Bread &amp; Milk Breakfast Combo"></option>
+                        <option value="Butter Cookies"></option>
+                        <option value="Campus Pencil Case"></option>
+                        <option value="Capture Compact Camera"></option>
+                        <option value="Cheddar Cheese Block"></option>
+                        <option value="Classic Ceramic Mug"></option>
+                        <option value="Cloud White Bedsheet"></option>
+                        <option value="CloudStep Sneakers"></option>
+                        <option value="Cooking Oil"></option>
+                        <option value="Cream Knit Sweater"></option>
+                        <option value="Creative Colour Marker Set"></option>
+                        <option value="Crunchy Popcorn"></option>
+                        <option value="Crunchy Salted Chips"></option>
+                        <option value="Desk Organizer"></option>
+                        <option value="Everyday Detangling Brush"></option>
+                        <option value="Everyday Lentils"></option>
+                        <option value="Everyday Navy Hoodie"></option>
+                        <option value="Farm Eggs Carton"></option>
+                        <option value="Farm Fresh Carrots"></option>
+                        <option value="Focus Desk Lamp"></option>
+                        <option value="Fresh Broccoli"></option>
+                        <option value="Fresh Plain Yogurt"></option>
+                        <option value="Fresh Vegetable Basket"></option>
+                        <option value="Glow Ritual Gift Set"></option>
+                        <option value="Golden Aura Perfume"></option>
+                        <option value="Heritage Leather Watch"></option>
+                        <option value="Hydra Cloud Moisturizer"></option>
+                        <option value="Indoor Plant &amp; Ceramic Pot"></option>
+                        <option value="Instant Noodles"></option>
+                        <option value="Juicy Oranges"></option>
+                        <option value="Kraft Notebook &amp; Pen Set"></option>
+                        <option value="Midnight Sunglasses"></option>
+                        <option value="Milk Chocolate Bar"></option>
+                        <option value="Neon Gaming Keyboard"></option>
+                        <option value="Nova 5G Smartphone"></option>
+                        <option value="NovaTab 10 Tablet"></option>
+                        <option value="Olive Utility Jacket"></option>
+                        <option value="Onion &amp; Potato Combo"></option>
+                        <option value="Peach Glow Face Serum"></option>
+                        <option value="Premium Everyday Rice"></option>
+                        <option value="Pulse Wireless Headphones"></option>
+                        <option value="Ready Rice Meal"></option>
+                        <option value="Ruby Stovetop Kettle"></option>
+                        <option value="Sage Accent Chair"></option>
+                        <option value="Seasonal Fruit Basket"></option>
+                        <option value="Soft Accent Cushion"></option>
+                        <option value="Stainless Cookware Set"></option>
+                        <option value="Studio Round Side Table"></option>
+                        <option value="Sun Shield Lotion"></option>
+                        <option value="Sweet Strawberries"></option>
+                        <option value="Timber Wall Clock"></option>
+                        <option value="Urban Leather Backpack"></option>
+                        <option value="Velvet Rose Lipstick"></option>
+                        <option value="Warm Tones Makeup Palette"></option>
+                    </datalist>
+                    <div class="search-panel">
+                        <label for="product-chooser">Open a product</label>
+                        <select id="product-chooser" aria-label="Choose a product to open">
+                            <option value="" selected>Choose or type a product name</option>
+                            <option value="watch">Active Smartwatch</option>
+                            <option value="earbuds">AirBeat Wireless Earbuds</option>
+                            <option value="laptop">AirLite 14 Laptop</option>
+                            <option value="handbag">Amber Crossbody Bag</option>
+                            <option value="sofa">Azure Lounge Sofa</option>
+                            <option value="speaker">Boom Mini Bluetooth Speaker</option>
+                            <option value="bread">Bread &amp; Milk Breakfast Combo</option>
+                            <option value="cookies">Butter Cookies</option>
+                            <option value="pencilcase">Campus Pencil Case</option>
+                            <option value="camera">Capture Compact Camera</option>
+                            <option value="cheese">Cheddar Cheese Block</option>
+                            <option value="mug">Classic Ceramic Mug</option>
+                            <option value="bedsheet">Cloud White Bedsheet</option>
+                            <option value="sneakers">CloudStep Sneakers</option>
+                            <option value="oil">Cooking Oil</option>
+                            <option value="sweater">Cream Knit Sweater</option>
+                            <option value="markers">Creative Colour Marker Set</option>
+                            <option value="popcorn">Crunchy Popcorn</option>
+                            <option value="chips">Crunchy Salted Chips</option>
+                            <option value="organizer">Desk Organizer</option>
+                            <option value="hairbrush">Everyday Detangling Brush</option>
+                            <option value="lentils">Everyday Lentils</option>
+                            <option value="hoodie">Everyday Navy Hoodie</option>
+                            <option value="eggs">Farm Eggs Carton</option>
+                            <option value="carrots">Farm Fresh Carrots</option>
+                            <option value="lamp">Focus Desk Lamp</option>
+                            <option value="broccoli">Fresh Broccoli</option>
+                            <option value="yogurt">Fresh Plain Yogurt</option>
+                            <option value="veggies">Fresh Vegetable Basket</option>
+                            <option value="beauty-set">Glow Ritual Gift Set</option>
+                            <option value="perfume">Golden Aura Perfume</option>
+                            <option value="wristwatch">Heritage Leather Watch</option>
+                            <option value="moisturizer">Hydra Cloud Moisturizer</option>
+                            <option value="plant">Indoor Plant &amp; Ceramic Pot</option>
+                            <option value="noodles">Instant Noodles</option>
+                            <option value="oranges">Juicy Oranges</option>
+                            <option value="notebook">Kraft Notebook &amp; Pen Set</option>
+                            <option value="sunglasses">Midnight Sunglasses</option>
+                            <option value="chocolate">Milk Chocolate Bar</option>
+                            <option value="keyboard">Neon Gaming Keyboard</option>
+                            <option value="phone">Nova 5G Smartphone</option>
+                            <option value="tablet">NovaTab 10 Tablet</option>
+                            <option value="jacket">Olive Utility Jacket</option>
+                            <option value="onions-potatoes">Onion &amp; Potato Combo</option>
+                            <option value="serum">Peach Glow Face Serum</option>
+                            <option value="rice">Premium Everyday Rice</option>
+                            <option value="headphones">Pulse Wireless Headphones</option>
+                            <option value="ready-meal">Ready Rice Meal</option>
+                            <option value="kettle">Ruby Stovetop Kettle</option>
+                            <option value="chair">Sage Accent Chair</option>
+                            <option value="fruits">Seasonal Fruit Basket</option>
+                            <option value="cushion">Soft Accent Cushion</option>
+                            <option value="cookware">Stainless Cookware Set</option>
+                            <option value="sidetable">Studio Round Side Table</option>
+                            <option value="sunscreen">Sun Shield Lotion</option>
+                            <option value="strawberries">Sweet Strawberries</option>
+                            <option value="clock">Timber Wall Clock</option>
+                            <option value="backpack">Urban Leather Backpack</option>
+                            <option value="lipstick">Velvet Rose Lipstick</option>
+                            <option value="makeup">Warm Tones Makeup Palette</option>
+                        </select>
+                        <div class="search-results">
+                            <a class="search-jump-result" data-search-id="watch" href="products/watch.html">Open Active Smartwatch ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="earbuds"
+                                href="products/earbuds.html"
+                            >Open AirBeat Wireless Earbuds ↗</a>
+                            <a class="search-jump-result" data-search-id="laptop" href="products/laptop.html">Open AirLite 14 Laptop ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="handbag"
+                                href="products/handbag.html"
+                            >Open Amber Crossbody Bag ↗</a>
+                            <a class="search-jump-result" data-search-id="sofa" href="products/sofa.html">Open Azure Lounge Sofa ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="speaker"
+                                href="products/speaker.html"
+                            >Open Boom Mini Bluetooth Speaker ↗</a>
+                            <a class="search-jump-result" data-search-id="bread" href="products/bread.html">Open Bread &amp; Milk Breakfast Combo ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="cookies"
+                                href="products/cookies.html"
+                            >Open Butter Cookies ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="pencilcase"
+                                href="products/pencilcase.html"
+                            >Open Campus Pencil Case ↗</a>
+                            <a class="search-jump-result" data-search-id="camera" href="products/camera.html">Open Capture Compact Camera ↗</a>
+                            <a class="search-jump-result" data-search-id="cheese" href="products/cheese.html">Open Cheddar Cheese Block ↗</a>
+                            <a class="search-jump-result" data-search-id="mug" href="products/mug.html">Open Classic Ceramic Mug ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="bedsheet"
+                                href="products/bedsheet.html"
+                            >Open Cloud White Bedsheet ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="sneakers"
+                                href="products/sneakers.html"
+                            >Open CloudStep Sneakers ↗</a>
+                            <a class="search-jump-result" data-search-id="oil" href="products/oil.html">Open Cooking Oil ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="sweater"
+                                href="products/sweater.html"
+                            >Open Cream Knit Sweater ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="markers"
+                                href="products/markers.html"
+                            >Open Creative Colour Marker Set ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="popcorn"
+                                href="products/popcorn.html"
+                            >Open Crunchy Popcorn ↗</a>
+                            <a class="search-jump-result" data-search-id="chips" href="products/chips.html">Open Crunchy Salted Chips ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="organizer"
+                                href="products/organizer.html"
+                            >Open Desk Organizer ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="hairbrush"
+                                href="products/hairbrush.html"
+                            >Open Everyday Detangling Brush ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="lentils"
+                                href="products/lentils.html"
+                            >Open Everyday Lentils ↗</a>
+                            <a class="search-jump-result" data-search-id="hoodie" href="products/hoodie.html">Open Everyday Navy Hoodie ↗</a>
+                            <a class="search-jump-result" data-search-id="eggs" href="products/eggs.html">Open Farm Eggs Carton ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="carrots"
+                                href="products/carrots.html"
+                            >Open Farm Fresh Carrots ↗</a>
+                            <a class="search-jump-result" data-search-id="lamp" href="products/lamp.html">Open Focus Desk Lamp ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="broccoli"
+                                href="products/broccoli.html"
+                            >Open Fresh Broccoli ↗</a>
+                            <a class="search-jump-result" data-search-id="yogurt" href="products/yogurt.html">Open Fresh Plain Yogurt ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="veggies"
+                                href="products/veggies.html"
+                            >Open Fresh Vegetable Basket ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="beauty-set"
+                                href="products/beauty-set.html"
+                            >Open Glow Ritual Gift Set ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="perfume"
+                                href="products/perfume.html"
+                            >Open Golden Aura Perfume ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="wristwatch"
+                                href="products/wristwatch.html"
+                            >Open Heritage Leather Watch ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="moisturizer"
+                                href="products/moisturizer.html"
+                            >Open Hydra Cloud Moisturizer ↗</a>
+                            <a class="search-jump-result" data-search-id="plant" href="products/plant.html">Open Indoor Plant &amp; Ceramic Pot ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="noodles"
+                                href="products/noodles.html"
+                            >Open Instant Noodles ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="oranges"
+                                href="products/oranges.html"
+                            >Open Juicy Oranges ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="notebook"
+                                href="products/notebook.html"
+                            >Open Kraft Notebook &amp; Pen Set ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="sunglasses"
+                                href="products/sunglasses.html"
+                            >Open Midnight Sunglasses ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="chocolate"
+                                href="products/chocolate.html"
+                            >Open Milk Chocolate Bar ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="keyboard"
+                                href="products/keyboard.html"
+                            >Open Neon Gaming Keyboard ↗</a>
+                            <a class="search-jump-result" data-search-id="phone" href="products/phone.html">Open Nova 5G Smartphone ↗</a>
+                            <a class="search-jump-result" data-search-id="tablet" href="products/tablet.html">Open NovaTab 10 Tablet ↗</a>
+                            <a class="search-jump-result" data-search-id="jacket" href="products/jacket.html">Open Olive Utility Jacket ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="onions-potatoes"
+                                href="products/onions-potatoes.html"
+                            >Open Onion &amp; Potato Combo ↗</a>
+                            <a class="search-jump-result" data-search-id="serum" href="products/serum.html">Open Peach Glow Face Serum ↗</a>
+                            <a class="search-jump-result" data-search-id="rice" href="products/rice.html">Open Premium Everyday Rice ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="headphones"
+                                href="products/headphones.html"
+                            >Open Pulse Wireless Headphones ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="ready-meal"
+                                href="products/ready-meal.html"
+                            >Open Ready Rice Meal ↗</a>
+                            <a class="search-jump-result" data-search-id="kettle" href="products/kettle.html">Open Ruby Stovetop Kettle ↗</a>
+                            <a class="search-jump-result" data-search-id="chair" href="products/chair.html">Open Sage Accent Chair ↗</a>
+                            <a class="search-jump-result" data-search-id="fruits" href="products/fruits.html">Open Seasonal Fruit Basket ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="cushion"
+                                href="products/cushion.html"
+                            >Open Soft Accent Cushion ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="cookware"
+                                href="products/cookware.html"
+                            >Open Stainless Cookware Set ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="sidetable"
+                                href="products/sidetable.html"
+                            >Open Studio Round Side Table ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="sunscreen"
+                                href="products/sunscreen.html"
+                            >Open Sun Shield Lotion ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="strawberries"
+                                href="products/strawberries.html"
+                            >Open Sweet Strawberries ↗</a>
+                            <a class="search-jump-result" data-search-id="clock" href="products/clock.html">Open Timber Wall Clock ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="backpack"
+                                href="products/backpack.html"
+                            >Open Urban Leather Backpack ↗</a>
+                            <a
+                                class="search-jump-result"
+                                data-search-id="lipstick"
+                                href="products/lipstick.html"
+                            >Open Velvet Rose Lipstick ↗</a>
+                            <a class="search-jump-result" data-search-id="makeup" href="products/makeup.html">Open Warm Tones Makeup Palette ↗</a>
+                        </div>
+                        <p class="search-help">Type above for suggestions; choose a product in this list to open its page.</p>
+                        <a class="search-directory" href="search.html">Browse all 60 products →</a>
+                    </div>
+                </div>
+                <div class="head-actions">
+                    <div class="theme-switches">
+                        <div class="theme-choice theme-default" role="group" aria-label="Colour mode">
+                            <a
+                                class="theme-button"
+                                href="../index.html"
+                                title="Light mode"
+                                aria-label="Switch to light mode"
+                            >☀</a>
+                            <span
+                                class="theme-button active-theme"
+                                title="Dark mode active"
+                                aria-label="Dark mode active"
+                                aria-current="true"
+                            >☾</span>
+                        </div>
+                        <div
+                            class="theme-choice theme-variant"
+                            data-theme-fragment="shop"
+                            role="group"
+                            aria-label="Colour mode"
+                        >
+                            <a
+                                class="theme-button"
+                                href="../index.html#shop"
+                                title="Light mode"
+                                aria-label="Switch to light mode"
+                            >☀</a>
+                            <span
+                                class="theme-button active-theme"
+                                title="Dark mode active"
+                                aria-label="Dark mode active"
+                                aria-current="true"
+                            >☾</span>
+                        </div>
+                    </div>
+                    <a class="account-link" href="signin.html" aria-label="Sign in">
+                        <b>♙</b>
+                        <span>Sign in</span>
+                    </a>
+                    <a class="cart-link" href="cart.html" aria-label="Shopping kart">
+                        <b>🛒</b>
+                        <span>Kart</span>
+                    </a>
+                </div>
+            </div>
+            <nav class="nav" aria-label="Product categories">
+                <div class="nav-inner">
+                    <div class="wrap">
+                        <a href="index.html">Home</a>
+                        <a href="categories/electronics.html">Electronics</a>
+                        <a href="categories/fashion.html">Clothing & Fashion</a>
+                        <a href="categories/beauty.html">Beauty & Care</a>
+                        <a href="categories/stationery.html">Stationery</a>
+                        <a href="categories/furniture.html">Furniture</a>
+                        <a href="categories/home.html">Home & Living</a>
+                        <a class="switch" href="minutesx/index.html">⚡ MinutesX</a>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+        <main class="wrap">
+
+            <section class="hero">
+                <div class="hero-copy">
+                    <span class="eyebrow">T-Kart • Treasure Kart</span>
+                    <h1>Find your<br>next <span>treasure.</span></h1>
+                    <p>Everyday finds. Extraordinary choices. Discover a world of electronics, fashion, beauty and home essentials.</p>
+                    <div class="actions">
+                        <a class="btn" href="#shop">Shop collection ↗</a>
+                        <a class="btn outline" href="minutesx/index.html">⚡ MinutesX</a>
+                    </div>
+                </div>
+                <div
+                    class="hero-art"
+                    role="img"
+                    aria-label="Colourful product campaign with everyday essentials"
+                ></div>
+            </section>
+            <div class="benefits">
+                <div class="benefit">
+                    <i>✦</i>
+                    <div>
+                        <b>Wide selection</b>
+                        <small>Find something for everyone</small>
+                    </div>
+                </div>
+                <div class="benefit">
+                    <i>✓</i>
+                    <div>
+                        <b>Quality choices</b>
+                        <small>Handpicked product collection</small>
+                    </div>
+                </div>
+                <div class="benefit">
+                    <i>🔒</i>
+                    <div>
+                        <b>Secure checkout</b>
+                        <small>Demo experience</small>
+                    </div>
+                </div>
+                <div class="benefit">
+                    <i>📦</i>
+                    <div>
+                        <b>Fast delivery</b>
+                        <small>From store to doorstep</small>
+                    </div>
+                </div>
+            </div>
+            <div id="shop">
+                <section class="section">
+                    <div class="section-title">
+                        <div>
+                            <h2>Explore the collections</h2>
+                            <p>Find your favourites by category.</p>
+                        </div>
+                    </div>
+                    <div class="cat-grid">
+                        <a class="cat" href="categories/electronics.html">
+                            <div class="photo p0" role="img" aria-label="Electronics"></div>
+                            <b>Electronics</b>
+                        </a>
+                        <a class="cat" href="categories/fashion.html">
+                            <div class="photo p4" role="img" aria-label="Clothing &amp; Fashion"></div>
+                            <b>Clothing & Fashion</b>
+                        </a>
+                        <a class="cat" href="categories/beauty.html">
+                            <div class="photo p7" role="img" aria-label="Beauty &amp; Care"></div>
+                            <b>Beauty & Care</b>
+                        </a>
+                        <a class="cat" href="categories/stationery.html">
+                            <div class="photo p10" role="img" aria-label="Stationery"></div>
+                            <b>Stationery</b>
+                        </a>
+                        <a class="cat" href="categories/furniture.html">
+                            <div class="photo p12" role="img" aria-label="Furniture"></div>
+                            <b>Furniture</b>
+                        </a>
+                        <a class="cat" href="categories/home.html">
+                            <div class="photo p13" role="img" aria-label="Home &amp; Living"></div>
+                            <b>Home & Living</b>
+                        </a>
+                    </div>
+                </section>
+            </div>
+            <div class="promo-grid">
+                <a class="promo promo-0" href="categories/electronics.html">
+                    <div>
+                        <small>Electronics & accessories</small>
+                        <h3>Upgrade your tech</h3>
+                        <span>Shop now ↗</span>
+                    </div>
+                    <div class="photo p0" role="img" aria-label="Pulse Wireless Headphones"></div>
+                </a>
+                <a class="promo promo-1" href="categories/fashion.html">
+                    <div>
+                        <small>Fashion essentials</small>
+                        <h3>Dress your way</h3>
+                        <span>Shop now ↗</span>
+                    </div>
+                    <div class="photo p4" role="img" aria-label="CloudStep Sneakers"></div>
+                </a>
+                <a class="promo promo-2" href="categories/beauty.html">
+                    <div>
+                        <small>Beauty & skincare</small>
+                        <h3>A little self-care</h3>
+                        <span>Shop now ↗</span>
+                    </div>
+                    <div class="photo p7" role="img" aria-label="Golden Aura Perfume"></div>
+                </a>
+            </div>
+
+            <section class="section">
+                <div class="section-title">
+                    <div>
+                        <h2>Trending treasures</h2>
+                        <p>Discover something worth adding to your kart.</p>
+                    </div>
+                    <a class="link" href="search.html">Shop all 60 →</a>
+                </div>
+                <div class="product-grid">
+                    <article class="product category-electronics">
+                        <a class="product-media" href="products/headphones.html">
+                            <div class="image-frame">
+                                <div class="photo p0" role="img" aria-label="Pulse Wireless Headphones"></div>
+                            </div>
+                            <span class="tag">29% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Electronics</small>
+                            <a href="products/headphones.html">
+                                <h3>Pulse Wireless Headphones</h3>
+                            </a>
+                            <div class="price">₹2,499 <del>₹3,499</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/headphones.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Pulse Wireless Headphones to kart"
+                                    title="Add to kart"
+                                    href="cart.html#headphones"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-fashion">
+                        <a class="product-media" href="products/sneakers.html">
+                            <div class="image-frame">
+                                <div class="photo p4" role="img" aria-label="CloudStep Sneakers"></div>
+                            </div>
+                            <span class="tag">29% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Clothing & Fashion</small>
+                            <a href="products/sneakers.html">
+                                <h3>CloudStep Sneakers</h3>
+                            </a>
+                            <div class="price">₹1,499 <del>₹2,099</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/sneakers.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add CloudStep Sneakers to kart"
+                                    title="Add to kart"
+                                    href="cart.html#sneakers"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-beauty">
+                        <a class="product-media" href="products/perfume.html">
+                            <div class="image-frame">
+                                <div class="photo p7" role="img" aria-label="Golden Aura Perfume"></div>
+                            </div>
+                            <span class="tag">31% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Beauty & Care</small>
+                            <a href="products/perfume.html">
+                                <h3>Golden Aura Perfume</h3>
+                            </a>
+                            <div class="price">₹899 <del>₹1,299</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/perfume.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Golden Aura Perfume to kart"
+                                    title="Add to kart"
+                                    href="cart.html#perfume"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-electronics">
+                        <a class="product-media" href="products/laptop.html">
+                            <div class="image-frame">
+                                <div class="photo p2" role="img" aria-label="AirLite 14 Laptop"></div>
+                            </div>
+                            <span class="tag">15% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Electronics</small>
+                            <a href="products/laptop.html">
+                                <h3>AirLite 14 Laptop</h3>
+                            </a>
+                            <div class="price">₹38,999 <del>₹45,999</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/laptop.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add AirLite 14 Laptop to kart"
+                                    title="Add to kart"
+                                    href="cart.html#laptop"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-electronics">
+                        <a class="product-media" href="products/earbuds.html">
+                            <div class="image-frame">
+                                <div class="photo p20" role="img" aria-label="AirBeat Wireless Earbuds"></div>
+                            </div>
+                            <span class="tag">35% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Electronics</small>
+                            <a href="products/earbuds.html">
+                                <h3>AirBeat Wireless Earbuds</h3>
+                            </a>
+                            <div class="price">₹1,299 <del>₹1,999</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/earbuds.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add AirBeat Wireless Earbuds to kart"
+                                    title="Add to kart"
+                                    href="cart.html#earbuds"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-electronics">
+                        <a class="product-media" href="products/camera.html">
+                            <div class="image-frame">
+                                <div class="photo p23" role="img" aria-label="Capture Compact Camera"></div>
+                            </div>
+                            <span class="tag">25% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Electronics</small>
+                            <a href="products/camera.html">
+                                <h3>Capture Compact Camera</h3>
+                            </a>
+                            <div class="price">₹8,999 <del>₹11,999</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/camera.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Capture Compact Camera to kart"
+                                    title="Add to kart"
+                                    href="cart.html#camera"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-fashion">
+                        <a class="product-media" href="products/handbag.html">
+                            <div class="image-frame">
+                                <div class="photo p28" role="img" aria-label="Amber Crossbody Bag"></div>
+                            </div>
+                            <span class="tag">31% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Clothing & Fashion</small>
+                            <a href="products/handbag.html">
+                                <h3>Amber Crossbody Bag</h3>
+                            </a>
+                            <div class="price">₹1,099 <del>₹1,599</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/handbag.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Amber Crossbody Bag to kart"
+                                    title="Add to kart"
+                                    href="cart.html#handbag"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-beauty">
+                        <a class="product-media" href="products/beauty-set.html">
+                            <div class="image-frame">
+                                <div class="photo p34" role="img" aria-label="Glow Ritual Gift Set"></div>
+                            </div>
+                            <span class="tag">29% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Beauty & Care</small>
+                            <a href="products/beauty-set.html">
+                                <h3>Glow Ritual Gift Set</h3>
+                            </a>
+                            <div class="price">₹1,199 <del>₹1,699</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/beauty-set.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Glow Ritual Gift Set to kart"
+                                    title="Add to kart"
+                                    href="cart.html#beauty-set"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-furniture">
+                        <a class="product-media" href="products/sofa.html">
+                            <div class="image-frame">
+                                <div class="photo p39" role="img" aria-label="Azure Lounge Sofa"></div>
+                            </div>
+                            <span class="tag">20% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Furniture</small>
+                            <a href="products/sofa.html">
+                                <h3>Azure Lounge Sofa</h3>
+                            </a>
+                            <div class="price">₹15,999 <del>₹19,999</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/sofa.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Azure Lounge Sofa to kart"
+                                    title="Add to kart"
+                                    href="cart.html#sofa"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-home">
+                        <a class="product-media" href="products/cushion.html">
+                            <div class="image-frame">
+                                <div class="photo p41" role="img" aria-label="Soft Accent Cushion"></div>
+                            </div>
+                            <span class="tag">29% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Home & Living</small>
+                            <a href="products/cushion.html">
+                                <h3>Soft Accent Cushion</h3>
+                            </a>
+                            <div class="price">₹499 <del>₹699</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/cushion.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Soft Accent Cushion to kart"
+                                    title="Add to kart"
+                                    href="cart.html#cushion"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="minutes-promo">
+                <div>
+                    <span class="eyebrow">⚡ MinutesX</span>
+                    <h2>Need It? Get It.<br>Instantly.</h2>
+                    <p>Groceries, snacks and everyday essentials — when you need them.</p>
+                    <a class="btn" href="minutesx/index.html">Enter MinutesX ↗</a>
+                </div>
+                <div
+                    class="original-banner mx-banner"
+                    role="img"
+                    aria-label="Original MinutesX instant delivery banner"
+                ></div>
+            </section>
+
+            <section class="section">
+                <div class="section-title">
+                    <div>
+                        <h2>More everyday favourites</h2>
+                        <p>Explore the rest of our collection.</p>
+                    </div>
+                    <a class="link" href="search.html">View all products →</a>
+                </div>
+                <div class="product-grid">
+                    <article class="product category-fashion">
+                        <a class="product-media" href="products/hoodie.html">
+                            <div class="image-frame">
+                                <div class="photo p5" role="img" aria-label="Everyday Navy Hoodie"></div>
+                            </div>
+                            <span class="tag">33% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Clothing & Fashion</small>
+                            <a href="products/hoodie.html">
+                                <h3>Everyday Navy Hoodie</h3>
+                            </a>
+                            <div class="price">₹999 <del>₹1,499</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/hoodie.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Everyday Navy Hoodie to kart"
+                                    title="Add to kart"
+                                    href="cart.html#hoodie"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-stationery">
+                        <a class="product-media" href="products/notebook.html">
+                            <div class="image-frame">
+                                <div class="photo p10" role="img" aria-label="Kraft Notebook &amp; Pen Set"></div>
+                            </div>
+                            <span class="tag">29% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Stationery</small>
+                            <a href="products/notebook.html">
+                                <h3>Kraft Notebook & Pen Set</h3>
+                            </a>
+                            <div class="price">₹249 <del>₹349</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/notebook.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Kraft Notebook &amp; Pen Set to kart"
+                                    title="Add to kart"
+                                    href="cart.html#notebook"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-furniture">
+                        <a class="product-media" href="products/chair.html">
+                            <div class="image-frame">
+                                <div class="photo p12" role="img" aria-label="Sage Accent Chair"></div>
+                            </div>
+                            <span class="tag">21% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Furniture</small>
+                            <a href="products/chair.html">
+                                <h3>Sage Accent Chair</h3>
+                            </a>
+                            <div class="price">₹7,499 <del>₹9,499</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/chair.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Sage Accent Chair to kart"
+                                    title="Add to kart"
+                                    href="cart.html#chair"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-home">
+                        <a class="product-media" href="products/mug.html">
+                            <div class="image-frame">
+                                <div class="photo p14" role="img" aria-label="Classic Ceramic Mug"></div>
+                            </div>
+                            <span class="tag">33% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Home & Living</small>
+                            <a href="products/mug.html">
+                                <h3>Classic Ceramic Mug</h3>
+                            </a>
+                            <div class="price">₹199 <del>₹299</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/mug.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Classic Ceramic Mug to kart"
+                                    title="Add to kart"
+                                    href="cart.html#mug"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-fashion">
+                        <a class="product-media" href="products/jacket.html">
+                            <div class="image-frame">
+                                <div class="photo p25" role="img" aria-label="Olive Utility Jacket"></div>
+                            </div>
+                            <span class="tag">28% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Clothing & Fashion</small>
+                            <a href="products/jacket.html">
+                                <h3>Olive Utility Jacket</h3>
+                            </a>
+                            <div class="price">₹1,799 <del>₹2,499</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/jacket.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Olive Utility Jacket to kart"
+                                    title="Add to kart"
+                                    href="cart.html#jacket"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-fashion">
+                        <a class="product-media" href="products/sweater.html">
+                            <div class="image-frame">
+                                <div class="photo p26" role="img" aria-label="Cream Knit Sweater"></div>
+                            </div>
+                            <span class="tag">29% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Clothing & Fashion</small>
+                            <a href="products/sweater.html">
+                                <h3>Cream Knit Sweater</h3>
+                            </a>
+                            <div class="price">₹1,199 <del>₹1,699</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/sweater.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Cream Knit Sweater to kart"
+                                    title="Add to kart"
+                                    href="cart.html#sweater"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-beauty">
+                        <a class="product-media" href="products/moisturizer.html">
+                            <div class="image-frame">
+                                <div class="photo p31" role="img" aria-label="Hydra Cloud Moisturizer"></div>
+                            </div>
+                            <span class="tag">31% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Beauty & Care</small>
+                            <a href="products/moisturizer.html">
+                                <h3>Hydra Cloud Moisturizer</h3>
+                            </a>
+                            <div class="price">₹449 <del>₹649</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/moisturizer.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Hydra Cloud Moisturizer to kart"
+                                    title="Add to kart"
+                                    href="cart.html#moisturizer"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-stationery">
+                        <a class="product-media" href="products/markers.html">
+                            <div class="image-frame">
+                                <div class="photo p35" role="img" aria-label="Creative Colour Marker Set"></div>
+                            </div>
+                            <span class="tag">33% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Stationery</small>
+                            <a href="products/markers.html">
+                                <h3>Creative Colour Marker Set</h3>
+                            </a>
+                            <div class="price">₹399 <del>₹599</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/markers.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Creative Colour Marker Set to kart"
+                                    title="Add to kart"
+                                    href="cart.html#markers"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-home">
+                        <a class="product-media" href="products/kettle.html">
+                            <div class="image-frame">
+                                <div class="photo p40" role="img" aria-label="Ruby Stovetop Kettle"></div>
+                            </div>
+                            <span class="tag">28% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Home & Living</small>
+                            <a href="products/kettle.html">
+                                <h3>Ruby Stovetop Kettle</h3>
+                            </a>
+                            <div class="price">₹1,299 <del>₹1,799</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/kettle.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Ruby Stovetop Kettle to kart"
+                                    title="Add to kart"
+                                    href="cart.html#kettle"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="product category-home">
+                        <a class="product-media" href="products/bedsheet.html">
+                            <div class="image-frame">
+                                <div class="photo p43" role="img" aria-label="Cloud White Bedsheet"></div>
+                            </div>
+                            <span class="tag">33% OFF</span>
+                        </a>
+                        <div class="product-info">
+                            <small>Home & Living</small>
+                            <a href="products/bedsheet.html">
+                                <h3>Cloud White Bedsheet</h3>
+                            </a>
+                            <div class="price">₹799 <del>₹1,199</del></div>
+                            <div class="product-actions">
+                                <a class="btn outline" href="products/bedsheet.html">View details</a>
+                                <a
+                                    class="quick-add"
+                                    aria-label="Add Cloud White Bedsheet to kart"
+                                    title="Add to kart"
+                                    href="cart.html#bedsheet"
+                                >+</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <section class="brand-story">
+                <div class="original-banner tk-banner" role="img" aria-label="Original T-Kart banner"></div>
+                <div>
+                    <h2>Your treasure trove online.</h2>
+                    <p>One destination for technology, style, home and everyday living.</p>
+                    <a class="btn" href="search.html">Browse the catalogue →</a>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            <div class="wrap foot-grid">
+                <div>
+                    <a class="logo " href="index.html" aria-label="Store home"></a>
+                    <p class="muted">T-Kart · Your Treasure Trove Online</p>
+                </div>
+                <div>
+                    <h3>Explore</h3>
+                    <a href="index.html">T-Kart</a>
+                    <a href="minutesx/index.html">MinutesX</a>
+                    <a href="search.html">Product directory</a>
+                </div>
+                <div>
+                    <h3>Your account</h3>
+                    <a href="signin.html">Sign in</a>
+                    <a href="cart.html">Shopping kart</a>
+                    <a href="checkout.html">Checkout</a>
+                </div>
+            </div>
+            <div class="foot-bottom">
+                <div class="wrap">© 2026 T-Kart · HTML &amp; CSS student project · Demonstration only</div>
+            </div>
+        </footer>
+    </body>
+</html>
